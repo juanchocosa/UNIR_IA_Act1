@@ -2,6 +2,8 @@
 
 He escogido como concepto una plaza donde hay 3 tipos de personajes: **ciudadanos**, **policías** y **ladrones**. Los ciudadanos van paseando dando vueltas, los ladrones intentan robarles y los policías tendrán que atrapar a los ladrones.
 
+<img width="1155" height="662" alt="protoIA1" src="https://github.com/user-attachments/assets/fa3a3665-e160-4dc9-a2a5-29ba664960b2" />
+
 El sistema intenta emular una situación donde hay ladrones que van seleccionando a quien roban y si lo consiguen y huyen durante 10 segundos, consiguen su botín y se vuelven a camuflar entre la gente. Los policías solo disponen de esa ventana de tiempo para atraparles. Los ciudadanos darán la alarma y buscarán a los policías para que les ayuden. Todo con movimientos creibles empleando diferentes steering behaviors que ahora explicaré en detalle.
 
 ## Descripción detallada del diseño del software realizado.
